@@ -3,17 +3,17 @@
 运行：py examples/demo.py
 """
 
-from pathlib import Path
 import sys
 import tempfile
+from pathlib import Path
 
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
-from vision_toolkit.io import imread, imwrite  # noqa: E402
-from vision_toolkit.metrics import bbox_iou, nms  # noqa: E402
-from vision_toolkit.preprocess import letterbox, normalize  # noqa: E402
+from vision_toolkit.io import imread, imwrite
+from vision_toolkit.metrics import bbox_iou, nms
+from vision_toolkit.preprocess import letterbox, normalize
 
 
 def main() -> None:
