@@ -1,5 +1,9 @@
 # vision-algo-toolkit
 
+[![CI](https://github.com/awfds/vision-algo-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/awfds/vision-algo-toolkit/actions/workflows/ci.yml)
+[![Latest Release](https://img.shields.io/github/v/release/awfds/vision-algo-toolkit)](https://github.com/awfds/vision-algo-toolkit/releases)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 计算机视觉算法工具集：把项目里反复用到的图像读取、输入预处理、检测指标等代码整理成一套可复用的组件，少造轮子，多调参数。
 
 ## 特性
@@ -38,9 +42,17 @@ vision-algo-toolkit/
 ├── src/vision_toolkit/   # 核心模块：io / preprocess / metrics
 ├── tests/                # pytest 单元测试
 ├── examples/             # 可运行的使用示例
+├── .github/              # CI 工作流、issue/PR 模板、dependabot
+├── pyproject.toml        # 打包与工具配置（pip 可安装）
 ├── ROADMAP.md            # 路线图
 └── CHANGELOG.md          # 版本更新日志
 ```
+
+## 贡献与安全
+
+- 贡献流程、代码规范、发布流程见 [CONTRIBUTING.md](CONTRIBUTING.md)
+- 发现安全问题请遵循 [SECURITY.md](SECURITY.md)，通过私有漏洞渠道报告，勿在公开 issue 披露
+- 行为准则见 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
 
 ## 路线图与更新日志
 
