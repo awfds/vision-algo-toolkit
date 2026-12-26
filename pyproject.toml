@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vision-algo-toolkit"
+version = "0.1.0"
+description = "计算机视觉算法工具集：图像预处理、检测指标 (IoU/NMS)、推理封装常用组件"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Yalong Liang" }]
+keywords = ["computer-vision", "opencv", "numpy", "object-detection", "image-preprocessing"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Image Recognition",
+]
+dependencies = [
+    "numpy>=1.21",
+    "opencv-python>=4.5",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+    "ruff>=0.4",
+    "build>=1.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/awfds/vision-algo-toolkit"
+Repository = "https://github.com/awfds/vision-algo-toolkit"
+Changelog = "https://github.com/awfds/vision-algo-toolkit/blob/main/CHANGELOG.md"
+Roadmap = "https://github.com/awfds/vision-algo-toolkit/blob/main/ROADMAP.md"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
